@@ -1,58 +1,60 @@
-Hi, I'm Chris 👋 🇳🇱
+# Hi, I'm Chris 👋 🇳🇱
 
-Founder & Independent Developer at **[MayPixels](https://maypixels.com/)** · Independent Digital Product Studio based in the Netherlands.
+Founder & Independent Developer at **[MayPixels](https://maypixels.com/)** · Independent European Digital Product Studio based in the Netherlands.
 
-I design and engineer fast, 100% client-side web applications, developer utilities, cognitive learning platforms, retro browser games, and on-device WebGPU AI — built with zero backend databases, zero user tracking, and full offline Progressive Web App (PWA) support.
-
----
-
-### 🏛️ Parent Studio — [MayPixels.com](https://maypixels.com/)
-
-**[MayPixels](https://maypixels.com/)** is my independent European digital product studio and multi-store application publisher. Every standalone product released under the MayPixels umbrella shares one strict architectural covenant: **100% local in-browser execution with zero server uploads**.
+I design and engineer fast, privacy-first applications, developer utilities, cognitive learning platforms, arcade & tabletop games, and on-device WebGPU AI — built for instant local execution, zero tracking telemetry, and cross-platform availability across Web, Desktop, and Mobile.
 
 ---
 
-### 🚀 Studio Portfolio & Active Releases
+## 🏛️ Parent Studio — [MayPixels.com](https://maypixels.com/)
 
-#### 01 / [MayOnlineTools (MoT)](https://mayonlinetools.com/) — Live Production
-*"Online by link. 100% Offline by design."* An all-in-one, privacy-first utility ecosystem for developers, sysadmins, and everyday productivity:
-- 🧰 **Client-Side Utilities**: Calculators, data & schema converters, cryptographic hashers, formatters, and visual CSS/SVG generators.
-- ⛓️ **Tool Chain & Pipeline Builder**: Connect and automate multi-step data transformations directly inside your browser sandbox.
-- 🤖 **[Local AI Studio (`/ai/`)](https://mayonlinetools.com/ai/)**: On-device neural suites (Whisper Speech-to-Text, MODNet Background Removal, Qwen LLM, BART Summarization, ViT Image Captioning, Sentiment Analysis & MarianMT Neural Translation) accelerated locally via WebGPU & WebAssembly.
-- 🎓 **[Educational Hub (`/hub/`)](https://mayonlinetools.com/hub/)**: Master engineering runbooks, cheat sheets, and technical guides covering Linux, Docker, Kubernetes, SQL indexing, DNSSEC, and Core Web Vitals.
-
-**Official Distribution:**
-- 🌐 **Web App (PWA)**: [mayonlinetools.com](https://mayonlinetools.com/)
-- 🪟 **Microsoft Store (Windows 10/11)**: [Download MoT on Microsoft Store](https://apps.microsoft.com/detail/9N1W1Q4P27W8)
-- 📦 **Amazon Appstore (Android & Fire OS)**: [Download MoT on Amazon Appstore](https://www.amazon.com/gp/product/B0HPYHJJ4G)
-
-#### 02 / [MayBrain](https://maypixels.com/maybrain/) — Cognitive Learning & Brain Gym (Live PWA)
-*"Daily cognitive agility. 100% client-side."* A Duolingo-inspired, zero-distraction educational and cognitive training platform engineered with zero paywalls, zero accounts, and 100% local progress storage:
-- 🧭 **Structured Learning Path**: Guided mastery units & interactive Guidebooks across *Deductive Logic*, *Pattern Recognition*, *Working Memory & Focus*, *Mental Math & Probability*, and *Lateral Thinking & Ciphers*.
-- 🧠 **Brain Gym & 1% Club Ladder**: Adaptive daily brain workouts, Core Cognitive Pillars, Science Reads, and the progressive *1% Lateral Thinking Ladder*.
-- ⚡ **Executive Cognitive Drills**: Science-backed *Memory Matrix*, *Dual N-Back*, and *Stroop Blitz* labs.
-- 🌐 **Live Web & PWA App**: [maypixels.com/maybrain/](https://maypixels.com/maybrain/)
-
-#### 03 / [MayArcade](https://maypixels.com/mayarcade/) — Retro Arcade & Tabletop Arena (Live PWA)
-*"Pure browser gaming. Solo & 2-player local/P2P."* An ad-free, instant-boot client-side game arcade built for offline solo high-score runs and head-to-head challenges without accounts:
-- 🕹️ **Retro Arcade**: *Block Drop*, *Neon Snake*, *Star Blaster*, and *2-Player Pass & Play Pong*.
-- ♟️ **Tabletop & P2P Duels**: *Chess* (vs AI, Pass & Play, or WebRTC P2P), *Sudoku* (4×4, 6×6, 9×9), *Word Duel*, and *Blitz Clash 1v1*.
-- 🌐 **Live Web & PWA App**: [maypixels.com/mayarcade/](https://maypixels.com/mayarcade/)
+**[MayPixels](https://maypixels.com/)** is my independent digital product studio and multi-store application publisher. Every product under the MayPixels umbrella is crafted around local-first performance, clean Google-grade tonal interfaces, full offline resilience, and strict European privacy standards.
 
 ---
 
-### 🛠️ Core Engineering Stack & Architecture
-- **Frontend & SSG**: Astro, Vue 3 (`<script setup lang="ts">`), React 19, TypeScript, Tailwind CSS
-- **Client-Side Compute**: Web Workers, WebAssembly (WASM / ONNX Runtime), W3C WebGPU, WebRTC P2P, HTML5 Canvas, Service Worker CacheStorage
-- **Edge & Security**: Cloudflare Pages, TLS 1.3 / HSTS Preload, DNSSEC, strict Content Security Policy (CSP), Grade A+ SSL Labs
+## 🚀 Studio Portfolio & Official Product Hubs
+
+### 01 / [MayOnlineTools (MoT)](https://maypixels.com/apps/mayonlinetools/) — Utility Suite, Technical Guides & Local AI
+*"Online by link. 100% Offline by design."*  
+An all-in-one, zero-upload utility workspace for developers, sysadmins, students, and everyday productivity:
+- 🧰 **Client-Side Workspace:** Calculators, unit & schema converters, text processors, cryptographic hashers, formatters, and visual CSS/SVG generators with lossless local history backup.
+- ⛓️ **Tool Chain & Pipeline Builder:** Connect and automate multi-step data transformations directly inside your browser sandbox.
+- 🤖 **Local AI Studio:** On-device neural suites (speech-to-text, background removal, local LLM chat, summarization, image captioning, sentiment analysis & neural translation) accelerated locally via WebGPU & WebAssembly.
+- 🎓 **Educational Hub:** Master engineering runbooks, cheat sheets, and technical guides covering Linux, DevOps, cloud infrastructure, security, and OS tuning.
+- 📦 **Overview, Web App & App Stores:** **[maypixels.com/apps/mayonlinetools](https://maypixels.com/apps/mayonlinetools/)** *(Direct Web Workspace: [mayonlinetools.com](https://mayonlinetools.com/))*
+
+### 02 / [MayBrain](https://maypixels.com/apps/maybrain/) — Cognitive Learning & Brain Gym
+*"Daily cognitive agility. Zero accounts required."*  
+A structured, distraction-free cognitive training and educational platform with instant start, zero paywalls, and optional anonymous Sync Key cloud backup:
+- 🧭 **Structured Learning Path:** Guided mastery units, interactive Guidebooks, and spaced-repetition reviews across logic, pattern recognition, working memory, mental math, lateral thinking, verbal reasoning, and spatial visualization.
+- 🧠 **Brain Gym & 1% Lateral Ladder:** Adaptive daily workouts, Core Cognitive Pillars, Science Reads, and progressive lateral thinking challenges.
+- ⚡ **Executive Cognitive Drills:** Interactive training labs including Memory Matrix, Dual N-Back, Stroop Blitz, Chimp Memory, Mental Rotation, Trail Tracker, Rapid Math, Digit Span, and Odd One Out.
+- 📦 **Overview, Web App & App Stores:** **[maypixels.com/apps/maybrain](https://maypixels.com/apps/maybrain/)**
+
+### 03 / [MayArcade](https://maypixels.com/apps/mayarcade/) — Retro Arcade, Tabletop & Multiplayer Arena
+*"Instant-boot gaming. Solo, Pass & Play, and Live Online 1v1."*  
+A tactile arcade and tabletop gaming platform engineered for solo high-score runs, local multiplayer, and live cross-device duels without mandatory sign-ups:
+- 🕹️ **Retro Action & Solo Puzzles:** Classic arcade cabinets, daily word & number puzzles, logic grids, and brain-teasing score chasers.
+- ♟️ **Tabletop, Strategy & Party Arenas:** Timeless board games, card classics, Pass & Play party modes, and real-time online 1v1 rooms with instant invite codes.
+- 🏆 **Cross-Device Sync & Leaderboards:** Global rankings, unlockable trophies, daily streaks, and anonymous Sync Key progress portability.
+- 📦 **Overview, Web App & App Stores:** **[maypixels.com/apps/mayarcade](https://maypixels.com/apps/mayarcade/)**
 
 ---
 
-### 📬 Connect & Support
-- 🌐 **Studio Website**: [maypixels.com](https://maypixels.com/)
-- 🛠️ **Utility Suite**: [mayonlinetools.com](https://mayonlinetools.com/)
-- 🧠 **Cognitive Learning**: [maypixels.com/maybrain/](https://maypixels.com/maybrain/)
-- 🕹️ **Retro & P2P Gaming**: [maypixels.com/mayarcade/](https://maypixels.com/mayarcade/)
-- ✉️ **Contact**: [contact@maypixels.com](mailto:contact@maypixels.com)
-- ☕ **Ko-fi**: [ko-fi.com/maypixels](https://ko-fi.com/maypixels)
-- 💖 **Sponsor on GitHub**: [github.com/sponsors/chriscm1995](https://github.com/sponsors/chriscm1995)
+## 🛠️ Core Engineering Stack & Architecture
+
+- **Frontend & Apps:** Astro, Vue, React, TypeScript, Tailwind CSS, Capacitor (Native Mobile)
+- **Client-Side Compute:** Web Workers, WebAssembly (WASM / ONNX Runtime), WebGPU, HTML5 Canvas, Web Audio Synthesizer, Service Worker Offline Caching
+- **Edge, Sync & Security:** Cloudflare Pages, EU-Hosted Realtime Rooms & Encrypted Sync Keys, TLS / HSTS Preload, DNSSEC, strict Content Security Policy (CSP), Grade A+ SSL Labs
+
+---
+
+## 📬 Connect & Support
+
+- 🌐 **Studio Hub:** [maypixels.com](https://maypixels.com/)
+- 🛠️ **MayOnlineTools Hub:** [maypixels.com/apps/mayonlinetools/](https://maypixels.com/apps/mayonlinetools/) · [mayonlinetools.com](https://mayonlinetools.com/)
+- 🧠 **MayBrain Hub:** [maypixels.com/apps/maybrain/](https://maypixels.com/apps/maybrain/)
+- 🕹️ **MayArcade Hub:** [maypixels.com/apps/mayarcade/](https://maypixels.com/apps/mayarcade/)
+- ✉️ **Contact:** [contact@maypixels.com](mailto:contact@maypixels.com)
+- ☕ **Ko-fi:** [ko-fi.com/maypixels](https://ko-fi.com/maypixels)
+- 💖 **Sponsor on GitHub:** [github.com/sponsors/chriscm1995](https://github.com/sponsors/chriscm1995)
